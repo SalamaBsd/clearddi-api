@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+rdkit
+shap
+xgboost==2.1.4
+scikit-learn
+joblib
+pandas
+numpy
+pyarrow
+pydantic
